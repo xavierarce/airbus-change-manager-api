@@ -1,4 +1,4 @@
-package com.airbus.dpcp.change_manager_api;
+package com.airbus.dpcp;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
